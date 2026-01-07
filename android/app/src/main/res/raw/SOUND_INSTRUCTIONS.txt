@@ -1,0 +1,25 @@
+NOTIFICATION SOUND SETUP
+========================
+
+To add a pleasant notification sound that plays for 15 seconds:
+
+1. Find or download a pleasant ringtone (MP3 or OGG format)
+   - Recommended: Soft chime, pleasant bell, or gentle melody
+   - Duration: 15 seconds or less
+   - Keep file size small (under 500KB)
+
+2. Rename the file to: notification_sound.mp3 (or .ogg)
+
+3. Place the file in this directory:
+   android/app/src/main/res/raw/
+
+4. The file will be automatically used for:
+   - 6 PM evening reminder
+   - 30-minute repeat reminders (until worklog submitted)
+
+If no sound file is added, the system will use the default notification sound.
+
+You can download free notification sounds from:
+- Zapsplat.com
+- Freesound.org
+- Notification Sounds (search on Google)
